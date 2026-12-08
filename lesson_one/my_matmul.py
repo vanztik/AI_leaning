@@ -34,8 +34,8 @@ z = my_matmul(a, b)
 myend = time.perf_counter()
 
 npstart = time.perf_counter()
-x = my_matmul(a, b)
+x = np.matmul(a, b)
 npend = time.perf_counter()
 
-print(z,'=============================', x)
+print(z, x)
 print(f"My time: {myend - mystart: .6f} seconds\nNumPy time: {npend - npstart: .6f} seconds")
